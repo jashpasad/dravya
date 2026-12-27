@@ -1,0 +1,35 @@
+{
+ "n": 64,
+ "auto_right": 30,
+ "suggest_right": 4,
+ "missed": [
+  "Paracetamol API",
+  "Acetic Anhydride 98% Tanker",
+  "Salycilic acid IP",
+  "IBUPROFEN USP 38 micron",
+  "IBB 99.5%",
+  "Dicyandiamide 99.5",
+  "Lignocaine base",
+  "Acetic Acid Glacial 99%"
+ ],
+ "suggest_wrong": [
+  [
+   "m-Aminophenol",
+   "para-aminophenol"
+  ],
+  [
+   "Dimethylamine 40% solution",
+   "diethylamine"
+  ],
+  [
+   "Diethylamine hydrochloride",
+   "dimethylamine hydrochloride"
+  ],
+  [
+   "Ofloxacin BP",
+   "norfloxacin"
+  ]
+ ],
+ "auto_wrong": [],
+ "named": 42
+}

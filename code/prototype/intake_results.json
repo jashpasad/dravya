@@ -1,0 +1,104 @@
+{
+ "honest surge": {
+  "verdict": "Physically supported",
+  "new_supplier": false,
+  "refused": [],
+  "invoiced": 1044000,
+  "unsupported": 0,
+  "confirmed": 1.0
+ },
+ "phantom sales, bills genuine": {
+  "verdict": "Physically impossible",
+  "new_supplier": false,
+  "refused": [],
+  "invoiced": 1044000,
+  "unsupported": 42861,
+  "confirmed": 1.0
+ },
+ "purchase bills altered after signing": {
+  "verdict": "Ask before financing",
+  "new_supplier": false,
+  "refused": [
+   "signature does not match"
+  ],
+  "invoiced": 1044000,
+  "unsupported": 554720,
+  "confirmed": 1.0
+ },
+ "honest exporter, one damaged file": {
+  "verdict": "Ask before financing",
+  "new_supplier": false,
+  "refused": [
+   "signature does not match"
+  ],
+  "invoiced": 1044000,
+  "unsupported": 80220,
+  "confirmed": 1.0
+ },
+ "every bill submitted twice": {
+  "verdict": "Physically impossible",
+  "new_supplier": false,
+  "refused": [
+   "same bill counted twice"
+  ],
+  "invoiced": 1044000,
+  "unsupported": 42861,
+  "confirmed": 1.0
+ },
+ "gap filled with unsigned paper bills": {
+  "verdict": "Ask before financing",
+  "new_supplier": false,
+  "refused": [],
+  "invoiced": 1044000,
+  "unsupported": 128777,
+  "confirmed": 0.619
+ },
+ "another company's bill slipped in": {
+  "verdict": "Ask before financing",
+  "new_supplier": false,
+  "refused": [
+   "bill belongs to another company"
+  ],
+  "invoiced": 1044000,
+  "unsupported": 0,
+  "confirmed": 1.0
+ },
+ "an item with no recipe": {
+  "verdict": "Ask before financing",
+  "new_supplier": false,
+  "refused": [],
+  "invoiced": 1044000,
+  "unsupported": 0,
+  "confirmed": 1.0
+ },
+ "colluding supplier issues real signed bills": {
+  "verdict": "Ask before financing",
+  "new_supplier": true,
+  "refused": [],
+  "invoiced": 1044000,
+  "unsupported": 0,
+  "confirmed": 1.0
+ },
+ "tampered": {
+  "tried": 5000,
+  "accepted": 0
+ },
+ "unsigned_or_other_key_refused": [
+  true,
+  true
+ ],
+ "bills_per_second": 12643,
+ "pack_seconds": 0.011,
+ "yearly": [
+  {
+   "ceiling_kg": 166222.7842533539,
+   "yield_": 0.9024033659030316,
+   "verdict": "Possible"
+  },
+  {
+   "ceiling_kg": 166222.7842533539,
+   "yield_": 1.082884039083638,
+   "verdict": "Physically impossible"
+  }
+ ]
+}

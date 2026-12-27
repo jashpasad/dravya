@@ -1,0 +1,11 @@
+{
+ "n": 300,
+ "flagged": 287,
+ "first_reply_impossible": 0,
+ "would_be_without_rule": 266,
+ "right_material": 287,
+ "no_extra": 287,
+ "month_hit": 287,
+ "settled": 287,
+ "example": "Subject: Documents needed to complete your finance request\n\nDear [exporter],\n\nWe are checking your invoices against your raw material records. The records we have do not yet cover all the goods invoiced. This often means a bill was left out.\n\nPlease send:\n- Para-aminophenol: purchase bills for about 10.7 tonnes received by the end of November 2026. Please check September 2026 and November 2026 first.\n\nFor each bill, please send the signed e-invoice file, or the bill of entry if it was imported. If you bought finished goods or had them made elsewhere, send those bills instead.\n\nWe will run the check again when we receive them. This is not a refusal."
+}

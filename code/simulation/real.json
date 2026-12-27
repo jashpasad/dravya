@@ -1,0 +1,82 @@
+{
+ "2005-06": {
+  "production": 5111.06,
+  "ceiling": 4999.7,
+  "ratio": 1.0223,
+  "with_bought": 0.8923,
+  "headroom": -0.0218,
+  "norm_ratio": 1.1332,
+  "ac2o_excess": 1.122,
+  "kwh_t": 1302,
+  "util": 0.372,
+  "dcda": false
+ },
+ "2006-07": {
+  "production": 5965.67,
+  "ceiling": 5610.6,
+  "ratio": 1.0633,
+  "with_bought": 0.9893,
+  "headroom": -0.0595,
+  "norm_ratio": 1.1787,
+  "ac2o_excess": 1.204,
+  "kwh_t": 1721,
+  "util": 0.447,
+  "dcda": false
+ },
+ "2007-08": {
+  "production": 7116.44,
+  "ceiling": 6928.8,
+  "ratio": 1.0271,
+  "with_bought": 0.8976,
+  "headroom": -0.0264,
+  "norm_ratio": 1.1388,
+  "ac2o_excess": 1.169,
+  "kwh_t": 1579,
+  "util": 0.73,
+  "dcda": true
+ },
+ "2008-09 (9 months)": {
+  "production": 6486.29,
+  "ceiling": 6769.0,
+  "ratio": 0.9582,
+  "with_bought": 0.8356,
+  "headroom": 0.0436,
+  "norm_ratio": 1.0623,
+  "ac2o_excess": 1.121,
+  "kwh_t": 1719,
+  "util": 0.887,
+  "dcda": true
+ },
+ "2009-10": {
+  "production": 10307.58,
+  "ceiling": 11257.4,
+  "ratio": 0.9156,
+  "with_bought": 0.8009,
+  "headroom": 0.0921,
+  "norm_ratio": 1.015,
+  "ac2o_excess": 1.078,
+  "kwh_t": 1248,
+  "util": 1.057,
+  "dcda": true
+ },
+ "2010-11": {
+  "production": 9934.58,
+  "ceiling": 11294.8,
+  "ratio": 0.8796,
+  "with_bought": 0.8495,
+  "headroom": 0.1369,
+  "norm_ratio": 0.9751,
+  "ac2o_excess": 1.047,
+  "kwh_t": 1439,
+  "util": 0.955,
+  "dcda": true
+ },
+ "kwh_cv": 0.13632948765326694,
+ "kwh_steps": [
+  0.2790039734430252,
+  -0.08611378195589747,
+  0.08495099112720705,
+  -0.3202004564534757,
+  0.1424061579579945
+ ]
+}

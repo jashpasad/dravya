@@ -1,0 +1,105 @@
+[
+ {
+  "kid": "EDC57DE1358B",
+  "bills": 9,
+  "projects": [
+   "gst-e-invoicing",
+   "india-compliance"
+  ],
+  "bits": 2048,
+  "used": 2,
+  "independent_ok": 7,
+  "tampered_ok": 0,
+  "first_two": [
+   true,
+   true
+  ],
+  "independent": 7,
+  "items": [
+   [
+    "INV",
+    "17/09/2022",
+    "Test Service Item",
+    "995411",
+    1.0,
+    "NOS"
+   ],
+   [
+    "DBN",
+    "17/09/2022",
+    "Test Trading Goods 1",
+    "61149090",
+    1.0,
+    "NOS"
+   ],
+   [
+    "INV",
+    "16/09/2022",
+    "Test Trading Goods 1",
+    "61149090",
+    1.0,
+    "NOS"
+   ],
+   [
+    "CRN",
+    "17/09/2022",
+    "Test Trading Goods 1",
+    "61149090",
+    1.0,
+    "NOS"
+   ]
+  ]
+ },
+ {
+  "kid": "1513B821EE46",
+  "bills": 2,
+  "projects": [
+   "india-compliance"
+  ],
+  "bits": 2048,
+  "used": 2,
+  "independent_ok": 0,
+  "tampered_ok": 0,
+  "first_two": [
+   true,
+   true
+  ],
+  "independent": 0,
+  "items": [
+   [
+    "INV",
+    "02/10/2023",
+    "Test Trading Goods 1",
+    "61149090",
+    1.0,
+    "NOS"
+   ]
+  ]
+ },
+ {
+  "kid": "115F4426617A",
+  "bills": 2,
+  "projects": [
+   "india-gst-kit"
+  ],
+  "bits": 2048,
+  "used": 2,
+  "independent_ok": 0,
+  "tampered_ok": 0,
+  "first_two": [
+   true,
+   true
+  ],
+  "independent": 0,
+  "items": [
+   [
+    "INV",
+    "05/08/2020",
+    "ARTICLES FOR THE CONVEYAN",
+    "39231010",
+    150,
+    "BAG"
+   ]
+  ]
+ }
+]
